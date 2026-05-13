@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools >= 61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nagios-check_multiple"
+version = "0.0.1"
+description = "Run multiple Nagios checks and combine the results"
+requires-python = ">=3.9"
+license = "MIT"
+classifiers  = [
+  'Environment :: Console',
+  'Intended Audience :: System Administrators'
+]
+
+[project.readme]
+content-type = "text/markdown"
+file = "README.md"
+
+[project.scripts]
+check_multiple = "check_multiple.__main__:main"
+
+[project.urls]
+Homepage = "https://github.com/clarkbox/check_multiple"
+Documentation = "https://github.com/clarkbox/check_multiple/blob/master/README.md"
+Repository = "https://github.com/clarkbox/check_multiple.git"
+Issues = "https://github.com/clarkbox/check_multiple/issues"
+
+[tool.setuptools.packages.find]
+where = ["lib"]
