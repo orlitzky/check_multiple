@@ -61,4 +61,4 @@ OK
 
 Requirements:
 
-* Python 3.5 or greater (tested up to Python 3.9.11).
+* Python 3.9 or greater (tested up to Python 3.14).
