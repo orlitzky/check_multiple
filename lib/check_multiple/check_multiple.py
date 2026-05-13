@@ -59,15 +59,7 @@ def run_command(c):
 
     Returns a single CompletedProcess instance.
     """
-    # The "capture_output=True" keyword argument that we would like to
-    # pass to run() doesn't exist before python-3.7. Likewise, the
-    # "universal_newlines" argument has been renamed to "text", but
-    # only in python 3.7.
-    return subprocess.run(c,
-                          shell=True,
-                          stdout=subprocess.PIPE,
-                          stderr=subprocess.PIPE,
-                          universal_newlines=True)
+    return subprocess.run(c, shell=True, capture_output=True, text=True)
 
 
 def run_commands(command_list):
