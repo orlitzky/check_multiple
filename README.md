@@ -46,7 +46,7 @@ To run the script from a development checkout, you'll need to tell
 python where it can find the "check_multiple" package:
 
 ```
-$ PYTHONPATH="./lib" bin/check_multiple ...
+$ PYTHONPATH=lib python -m check_multiple ...
 ```
 
 The check_multiple package comes with a test suite that should always pass:
